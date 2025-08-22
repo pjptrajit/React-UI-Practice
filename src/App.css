@@ -1,0 +1,100 @@
+#inner-body img{
+    width: 25%;
+    height: 55vh;
+    margin-left: auto;
+    margin-right: 200px;
+    margin-top: 40px;
+}
+
+#main-nav-bar{
+    height: 5vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: large;
+    
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 200px;
+    list-style: none;
+    
+}
+li{
+    padding-right: 30px;
+    
+    
+   
+}
+ul li a{
+    text-decoration: none;
+    color: inherit;
+}
+ul li:hover {
+   font-size: larger;
+   font-family: 'Courier New', Courier, monospace;
+  
+   
+}
+
+
+#logo{
+    margin-left: 200px;
+    font-style: italic;
+}
+#main-body{
+    width: 100%;
+    height: 100vh;
+    background-color: #c7c3b9;
+    
+}
+#inner-body{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+}
+#inner-body-in{
+    width: 500px;
+    height: fit-content;
+    margin-left: 200px;
+}
+#inner-body.p{
+    text-align: center;
+}
+button{
+    width: 150px;
+    padding: 10px;
+    color: whitesmoke;
+    background-color: black;
+    align-self: center;
+}
+
+#second-div {
+    width: 100%;
+    height: 50vh;         
+    background-color: white; 
+    display: flex;
+}
+#second-div img{
+    width: 25%;
+    height: 55vh;
+    margin-left: 200px;
+    padding-top: 100px;
+    
+}
+
+
+#second-inner{
+    width: 500px;
+    height: fit-content;
+    margin-left: auto;
+    margin-right: 200px;
+      padding-top: 150px;    
+   
+}
+
+/*#second-inner h1{
+    margin-top: 100px;
+}*/
